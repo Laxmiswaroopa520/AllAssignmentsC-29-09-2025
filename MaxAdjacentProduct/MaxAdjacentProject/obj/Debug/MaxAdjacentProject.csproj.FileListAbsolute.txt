@@ -1,0 +1,15 @@
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\MaxAdjacentProject.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\MaxAdjacentProject.pdb
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\obj\Debug\MaxAdjacentProject.csproj.AssemblyReference.cache
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\obj\Debug\MaxAdjacentProject.csproj.CoreCompileInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\obj\Debug\MaxAdjac.7C11301F.Up2Date
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\obj\Debug\MaxAdjacentProject.dll
+C:\Users\Laxmi Bandaru\source\repos\MaxAdjacentProduct\MaxAdjacentProject\obj\Debug\MaxAdjacentProject.pdb

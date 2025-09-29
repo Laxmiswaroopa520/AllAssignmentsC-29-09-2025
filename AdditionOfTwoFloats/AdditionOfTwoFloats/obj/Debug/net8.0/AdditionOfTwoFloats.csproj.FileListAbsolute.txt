@@ -1,0 +1,16 @@
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\bin\Debug\net8.0\AdditionOfTwoFloats.exe
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\bin\Debug\net8.0\AdditionOfTwoFloats.deps.json
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\bin\Debug\net8.0\AdditionOfTwoFloats.runtimeconfig.json
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\bin\Debug\net8.0\AdditionOfTwoFloats.dll
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\bin\Debug\net8.0\AdditionOfTwoFloats.pdb
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.AssemblyInfoInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.AssemblyInfo.cs
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.csproj.CoreCompileInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.dll
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\refint\AdditionOfTwoFloats.dll
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.pdb
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.genruntimeconfig.cache
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\ref\AdditionOfTwoFloats.dll
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\bin\Debug\net8.0\AdditionOfTwoFloats.xml
+C:\Users\Laxmi Bandaru\source\repos\AdditionOfTwoFloats\AdditionOfTwoFloats\obj\Debug\net8.0\AdditionOfTwoFloats.xml

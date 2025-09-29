@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdditionOfTwoFloats", "AdditionOfTwoFloats.csproj", "{81029E08-E0BB-274C-1845-3E1009335218}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdditionOfTwoFloatsTest", "..\AdditionOfTwoFloatsTest\AdditionOfTwoFloatsTest.csproj", "{0C4FF4FC-B689-2C39-E17B-E795ED16A3FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81029E08-E0BB-274C-1845-3E1009335218}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81029E08-E0BB-274C-1845-3E1009335218}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81029E08-E0BB-274C-1845-3E1009335218}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81029E08-E0BB-274C-1845-3E1009335218}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C4FF4FC-B689-2C39-E17B-E795ED16A3FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C4FF4FC-B689-2C39-E17B-E795ED16A3FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C4FF4FC-B689-2C39-E17B-E795ED16A3FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C4FF4FC-B689-2C39-E17B-E795ED16A3FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1BF66410-DC60-429E-BF79-05EC465ABF05}
+	EndGlobalSection
+EndGlobal

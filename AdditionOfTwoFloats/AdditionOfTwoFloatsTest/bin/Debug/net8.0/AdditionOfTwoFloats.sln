@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AdditionOfTwoFloats</name>
+    </assembly>
+    <members>
+        <member name="T:AdditionOfTwoFloats.FloatAddition">
+            <summary>
+            Provides functionality to convert float numbers to binary (IEEE 754)
+            and perform addition using binary representation.
+            </summary>
+        </member>
+        <member name="M:AdditionOfTwoFloats.FloatAddition.FloatToBinary(System.Single)">
+            <summary>
+            Converts a float value to its 32-bit IEEE 754 binary representation.
+            </summary>
+            <param name="value">The float value to convert.</param>
+            <returns>32-bit binary string representing the float.</returns>
+        </member>
+        <member name="M:AdditionOfTwoFloats.FloatAddition.ExtractExponentMantisa(System.String,System.Int32@,System.Single@,System.Int32@)">
+            <summary>
+            Extracts the exponent, mantissa, and sign from a 32-bit IEEE 754 binary string.
+            </summary>
+            <param name="binary">The 32-bit binary string.</param>
+            <param name="exponent">Output exponent after removing bias.</param>
+            <param name="mantissa">Output mantissa (with implicit leading 1).</param>
+            <param name="sign">Output sign (1 for positive, -1 for negative).</param>
+        </member>
+        <member name="M:AdditionOfTwoFloats.FloatAddition.Main">
+            <summary>
+            Main program that takes two float numbers as input, converts them to binary,
+            performs addition using binary operations, and displays the result.
+            </summary>
+        </member>
+    </members>
+</doc>

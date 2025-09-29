@@ -1,0 +1,14 @@
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\IndexCountOfASubString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\IndexCountOfASubString.AssemblyInfoInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\IndexCountOfASubString.AssemblyInfo.cs
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\IndexCountOfASubString.csproj.CoreCompileInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\bin\Debug\net8.0\IndexCountOfASubString.exe
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\bin\Debug\net8.0\IndexCountOfASubString.deps.json
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\bin\Debug\net8.0\IndexCountOfASubString.runtimeconfig.json
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\bin\Debug\net8.0\IndexCountOfASubString.dll
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\bin\Debug\net8.0\IndexCountOfASubString.pdb
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\IndexCountOfASubString.dll
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\refint\IndexCountOfASubString.dll
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\IndexCountOfASubString.pdb
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\IndexCountOfASubString.genruntimeconfig.cache
+C:\Users\Laxmi Bandaru\source\repos\IndexCountOfASubString\IndexCountOfASubString\obj\Debug\net8.0\ref\IndexCountOfASubString.dll
